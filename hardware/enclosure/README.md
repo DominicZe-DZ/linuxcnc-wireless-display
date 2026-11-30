@@ -11,7 +11,7 @@ Autodesk Fusion. Overall size, assembled: **111 x 112 x 27 mm**.
 
 | File | Use |
 |---|---|
-| `enclosure.f3d` | Fusion archive, direct-edit bodies with their names |
+| `enclosure.f3d` | Fusion archive, direct-edit bodies with their names (it still holds the machine-specific lettering bodies; delete them if you reuse it) |
 | `enclosure.step` | Solid geometry for any other CAD |
 | `enclosure.3mf` | All parts in assembly position, in mm, one object per part |
 | `stl/` | One STL per part, ready for the slicer |
@@ -27,7 +27,6 @@ bed in the slicer before printing.
 | `battery_cover.stl` | 1 | Lid for the LiPo compartment |
 | `power_button.stl` | 1 | Guided cap for the board's power switch |
 | `alignment_pin_x4.stl` | 4 | Pins that align the two halves |
-| `inlay_emco_red.stl` | 1 set | Red EMCO lettering (four letters) |
 | `inlay_dz_red.stl` | 1 set | Red DZ lettering (two letters) |
 
 The board itself, the screen and the LiPo cell are bought separately.
@@ -38,5 +37,4 @@ final assembly; printers and boards both vary a bit.
 
 ## License
 
-[CC BY 4.0](../LICENSE.md), © 2026 Raúl Milla (DominicZe). The EMCO
-lettering is a trademark of its owner, see the license file.
+[CC BY 4.0](../LICENSE.md), © 2026 Raúl Milla (DominicZe).

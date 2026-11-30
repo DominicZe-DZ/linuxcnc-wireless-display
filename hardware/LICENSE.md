@@ -13,7 +13,5 @@ example:
 
 Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-The EMCO and DZ lettering inlays are included so the enclosure matches the
-one in the video. EMCO is a trademark of its owner and the license above
-doesn't grant any right to use it. Leave those parts out, or put your own
-lettering in, if you share or sell prints.
+The printable files only include the DZ lettering inlay. Third-party
+machine brand lettering is not part of this design.
