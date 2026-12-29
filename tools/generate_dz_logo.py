@@ -24,9 +24,9 @@ def main():
     # Horizontal layout: gear on the left, the two text lines on the right.
     width, height = 190, 40
     parts = [
-        {'bbox': [541, 220, 971, 612], 'target': [0, 0, 44, 40]},
-        {'bbox': [448, 628, 1022, 736], 'target': [52, 0, 138, 26]},
-        {'bbox': [448, 752, 1022, 792], 'target': [52, 29, 138, 10]},
+        {'bbox': [564, 220, 1015, 620], 'target': [0, 0, 44, 39]},
+        {'bbox': [481, 649, 1053, 759], 'target': [52, 0, 138, 26]},
+        {'bbox': [481, 775, 1055, 815], 'target': [52, 29, 138, 10]},
     ]
     horizontal = Image.new('L', (width, height), 0)
     for part in parts:
